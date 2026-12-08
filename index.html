@@ -7,22 +7,24 @@
     <title>The Camus Markup Language</title>
 </head>
 <body>
-    <p>Update 2024.9.13: Two points:</p>
-    <ul>
-        <li>Camus 1, Camus 2 and all the current related tools would be deprecated. From now on I will work on <b>Camus 3</b>.</li>
-        <li>Camus 3 would be incompatible with Camus 1.</li>
-    </ul>
-        
+    <p>Update 2026.12.8:</p>
+    <p>It's been a while.</p>
+    <p>I unfortunately have to use KDE, which has now abandoned X11 and went full wayland, in which Emacs refuses to resize properly,
+        for which I have to have AI make me a text editor that supports Emacs-style keyboard shortcuts (I refuse to use Vim and its
+        derivatives because that's for unsalvagable normies), which does not have org-mode support. So I thought - maybe I should bring
+        back my old tools. </p>
+    <p>So here we are.</p>
+    <p>
     <p>A glimpse of Camus 3's syntax:</p>
     <pre>
-* Level 1 heading
-** Level 2 heading
-*** Level 3 heading
-**** Level 4 heading
-***** Level 5 heading
-****** Level 6 heading
+= Level 1 heading
+== Level 2 heading
+=== Level 3 heading
+==== Level 4 heading
+===== Level 5 heading
+====== Level 6 heading
 
-*: top-title
+=: top-title
    title
    sub-title
    
@@ -34,7 +36,7 @@
 {=highlighted=} ^{superscript} _{subscript}
 
 {img(alt):url} {link(alt):url}
-{[namespace]/ref(alt):path}
+{namespace/ref(alt):path}
 {#tag-name}
 {footnote@1,2}
 
@@ -46,37 +48,37 @@
 + list item 2
   + list item 2.1
   + list item 2.2
-    +list item 2.2.1
+    + list item 2.2.1
     
 1.  ordered list item 1
 2.  ordered list item 2
     1.  ordered list item 2.1
 
-##table
+#{table
 headcell1|headcell2|headcell3
 -----
 row1cell1|row1cell2|row1cell3
 row2cell1|row2cell2|row2cell3
-##
+#}
 
-##code python
+#{code python
   some code...
-##
+#}
 
-##quote
+#{quote
   some quote...
-##
+#}
 
 
-##comment
+#{comment
   comment...
   comment...
   comment...
-##
+#}
 
-##=html
-<p>raw html output</p>
-##
+#{=html
+&lt;p&gt;raw html output&lt;/p&gt;
+#}
 
 [1]: footnote text 1
 [2]: footnote text 2
